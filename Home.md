@@ -9,4 +9,4 @@ The material of the workshop was created during the RoboCup German Open 2018, th
 
 ![Joint Rescue Forces at German Open 2018](https://external-amt2-1.xx.fbcdn.net/safe_image.php?d=AQDJV7cyxsoEkivi&w=540&h=282&url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FDbyaGQsW0AAZRwj.jpg%3Alarge&cfs=1&upscale=1&fallback=news_d_placeholder_publisher&sx=0&sy=0&sw=2048&sh=1070&_nc_hash=AQAYUGbDZT05JFs1)
 
-Arnoud Visser, Luis Gustavo Nardin, Sebastian Castro
+Luis Gustavo Nardin, Arnoud Visser, Sebastian Castro
