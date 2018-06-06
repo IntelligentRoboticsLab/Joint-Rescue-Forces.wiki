@@ -7,4 +7,6 @@ The material of the workshop can be found in [the code section](https://github.c
 
 The material of the workshop was created during the RoboCup German Open 2018, thanks to a collaboration support of the RoboCup Federation. Our approach is explained in [our Team Description Paper](https://staff.science.uva.nl/a.visser/publications/MachineLearningWorkshopRescue.pdf), which qualified us for the Infrastructure competition of the RoboCup Rescue Simulation.
 
+![Joint Rescue Forces at German Open 2018](https://external-amt2-1.xx.fbcdn.net/safe_image.php?d=AQDJV7cyxsoEkivi&w=540&h=282&url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FDbyaGQsW0AAZRwj.jpg%3Alarge&cfs=1&upscale=1&fallback=news_d_placeholder_publisher&sx=0&sy=0&sw=2048&sh=1070&_nc_hash=AQAYUGbDZT05JFs1)
+
 Arnoud Visser, Luis Gustavo Nardin, Sebastian Castro
