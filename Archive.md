@@ -2,13 +2,18 @@
 
 The Joint Rescue Forces has been active in the RoboCup Rescue Simulation since 2008. It has been a cooperation between researchers from different universities. 
 
+* Francesco Amigoni, Politecnico di Milano, Italy
 * Masaru Shimizu, Chukyo University, Nagoya, Japan
 * Nate Koenig, Open Source Robotics Foundation, San Francisco, USA
 * Tomoichi Takahashi, Meijo University, Nagoya, Japan
-* 
+* Victor Spirin, Oxford University, United Kingdom
+* Julian de Hoog, University of Melbourne, Australia
+* Stephen Cameron, Oxford University, United Kingdom
+* Arnoud Visser, Universiteit van Amsterdam
 
 The Joint Rescue Forces has participates several times in the Infrastructure competition. For this competition they always published their ideas in a paper and the accompanying code.
 
+* RoboCup 2016, - <a href=https://staff.fnwi.uva.nl/a.visser/research/roboresc/RoboCup2016/RCRS2016_paper_13.pdf>The Future of Robot Rescue Simulation Workshop</a> - <a href=https://staff.fnwi.uva.nl/a.visser/activities/FutureOfRescue/day0.php>code</a>.
 * RoboCup 2015, Hefei, China - <a href=https://staff.fnwi.uva.nl/a.visser/publications/USARSimGazeboPlugin.pdf>A realistic RoboCup Rescue Simulation based on Gazebo</a> - <a href=https://github.com/m-shimizu/RoboCupRescuePackage>code</a>.
 * RoboCup 2014, João Pessoa, Brazil - <a href=https://staff.fnwi.uva.nl/a.visser/publications/mresim-multi-robot.pdf>MRESim - A simulator for testing the behaviour of multiple robots exploring unknown environments.</a> - <a href=https://github.com/v-spirin/MRESim>code</a>.
 
