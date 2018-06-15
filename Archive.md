@@ -9,7 +9,7 @@ The Joint Rescue Forces has been active in the RoboCup Rescue Simulation since 2
 * Victor Spirin, Oxford University, United Kingdom
 * Julian de Hoog, University of Melbourne, Australia
 * Stephen Cameron, Oxford University, United Kingdom
-* Arnoud Visser, Universiteit van Amsterdam
+* Arnoud Visser, Universiteit van Amsterdam, The Netherlands
 
 The Joint Rescue Forces has participates several times in the Infrastructure competition. For this competition they always published their ideas in a paper and the accompanying code.
 
