@@ -2,6 +2,11 @@
 
 The Joint Rescue Forces has been active in the RoboCup Rescue Simulation since 2008. It has been a cooperation between researchers from different universities. 
 
+* Masaru Shimizu, Chukyo University, Nagoya, Japan
+* Nate Koenig, Open Source Robotics Foundation, San Francisco, USA
+* Tomoichi Takahashi, Meijo University, Nagoya, Japan
+* 
+
 The Joint Rescue Forces has participates several times in the Infrastructure competition. For this competition they always published their ideas in a paper and the accompanying code.
 
 * RoboCup 2015, Hefei, China - <a href=https://staff.fnwi.uva.nl/a.visser/publications/USARSimGazeboPlugin.pdf>A realistic RoboCup Rescue Simulation based on Gazebo</a> - <a href=https://github.com/m-shimizu/RoboCupRescuePackage>code</a>.
