@@ -2,22 +2,20 @@ In 2019 researchers of the major RoboCup Rescue Simulation League will a worksho
 
 The material of the workshop was created during the working week in Cambridge, thanks to a collaboration support of the RoboCup Federation.  The schedule of the week is as follows:
 
-### Tuesday March 20 - Preparing the infrastructure ###
+### Wednesday March 20 - Preparing the infrastructure ###
 * [Junior Robots to the Rescue](https://staff.fnwi.uva.nl/a.visser/activities/robocup/RoboCup2019/RoboCupJuniorRescue2019.pdf) - presentation Arnoud Visser
 * [Demo CoSpace](https://drive.google.com/file/d/1_4BCnYw6EXRo2fEEUSI6ttTDjNJUNSWC/view?usp=sharing) - presentation Josie Hughes
 * Demo Scratch 3.0 ROS - presentation Masuru Shimizu
 
-### Wednesday March 21 - Building an interface ###
+### Thursday  day March 21 - Building an interface ###
 
-### Thursday March 22 - Testing an interface ###
+### Friday March 22 - Testing an interface ###
 
-### Friday March 23 - Building the workshop ###
+### Saturday March 23 - Building the workshop ###
 
-### Saturday March 24 - Testing the workshop ###
+### Sunday March 24 - Creating the tutorials ###
 
-### Sunday March 25 - Creating the tutorials ###
-
-### Monday March 26 - Wrapping up ###
+### Monday March 25 - Wrapping up ###
 
 
 Our approach is summarized with a poster:
