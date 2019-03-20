@@ -5,7 +5,7 @@ The material of the workshop was created during the working week in Cambridge, t
 ### Tuesday March 20 - Preparing the infrastructure ###
 * [Junior Robots to the Rescue](https://staff.fnwi.uva.nl/a.visser/activities/robocup/RoboCup2019/RoboCupJuniorRescue2019.pdf) - presentation Arnoud Visser
 * Demo CoSpace - presentation Josie Hughes
-* Demo Sparc 3.0 ROS - presentation Masuru Shimizu
+* Demo Scratch 3.0 ROS - presentation Masuru Shimizu
 
 ### Wednesday March 21 - Building an interface ###
 
