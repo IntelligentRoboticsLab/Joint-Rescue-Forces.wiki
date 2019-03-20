@@ -4,6 +4,6 @@ The Joint-Rescue-Forces is a cooperation of researchers of different institutes,
 
 The material of the workshop was created during the working week in Cambridge, thanks to a collaboration support of the RoboCup Federation. More details can be found at [the Workshop page](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/wiki/RoboCup-2019). Our approach is summarized with a poster:
 
-![Workshop Poster](https://staff.fnwi.uva.nl/a.visser/research/roboresc/2018/MachineLearningWorkshopPoster2018.png?w=540)
+![Workshop Poster](https://staff.fnwi.uva.nl/a.visser/research/roboresc/2019/PosterCambridgeWorkshopRescueToCoSpace.png?w=540)
 
 
