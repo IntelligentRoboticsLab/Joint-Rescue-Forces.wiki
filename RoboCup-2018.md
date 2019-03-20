@@ -1,8 +1,4 @@
-Welcome to the Joint-Rescue-Forces wiki! 
-
-The Joint-Rescue-Forces is a cooperation of researchers of different institutes, who participate in the RoboCup Rescue Simulation league. The Joint-Rescue-Forces have been active for several years (see the [Joint-Rescue-Forces archive](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/wiki/Archive) for an overview).
-
-In 2018 the Joint-Rescue-Forces will give a workshop on Sunday-morning June 17th at the RoboCup in Montreal, Canada.
+In 2018 [the Joint-Rescue-Forces](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/wiki) has given a workshop on Sunday-morning June 17th at the RoboCup in Montreal, Canada.
 The material of the workshop can be found in [the code section](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/blob/master/tutorial/) of this repository, the presentation is mirrored on [this location](https://staff.fnwi.uva.nl/a.visser/activities/MachineLearningForRescue/slides/).
 
 ![Joint Rescue Forces at German Open 2018](https://external-amt2-1.xx.fbcdn.net/safe_image.php?d=AQDJV7cyxsoEkivi&w=540&h=282&url=https%3A%2F%2Fpbs.twimg.com%2Fmedia%2FDbyaGQsW0AAZRwj.jpg%3Alarge&cfs=1&upscale=1&fallback=news_d_placeholder_publisher&sx=0&sy=0&sw=2048&sh=1070&_nc_hash=AQAYUGbDZT05JFs1)
