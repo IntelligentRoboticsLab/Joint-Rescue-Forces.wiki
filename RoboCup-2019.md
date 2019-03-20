@@ -1,6 +1,6 @@
 In 2019 researchers of the major RoboCup Rescue Simulation League will a workshop at the RoboCup in Sydney, Australia. The preparations of this workshop are collected on the repository of the [the Joint-Rescue-Forces](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/wiki).
 
-The material of the workshop was created during the working week in Cambridge, thanks to a collaboration support of the RoboCup Federation.  The schedule of the week is as follows:
+The material of the workshop was created during the working week in Cambridge, thanks to a collaboration support of the RoboCup Federation. The minutes of this working week can be found in [the CoSpace branch of the code](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/tree/CoSpace). The schedule of the week is for the moment:
 
 ### Wednesday March 20 - Preparing the infrastructure ###
 * [Junior Robots to the Rescue](https://staff.fnwi.uva.nl/a.visser/activities/robocup/RoboCup2019/RoboCupJuniorRescue2019.pdf) - presentation Arnoud Visser
