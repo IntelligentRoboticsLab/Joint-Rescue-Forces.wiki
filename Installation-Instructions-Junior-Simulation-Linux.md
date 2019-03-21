@@ -6,6 +6,10 @@ The optimal chain is not defined yet, so at the end only a subset of these packa
 * Blocky -> Python -> ROS -> Webots
 * Matlab Live Script -> ROS -> Gazebo
 
+## Other operating systems ##
+
+These are the instructions for Linux, the recommended platform. These are also instructions for [Windows](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/wiki/Installation-Instructions-Junior-Simulation-Windows/). Unfortunately there are no instructions for the  Mac.
+
 ## Webots ##
 
 https://cyberbotics.com/#download (Windows / Mac / Linux)
