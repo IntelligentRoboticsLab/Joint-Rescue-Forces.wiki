@@ -8,6 +8,8 @@ The material of the workshop was created during the working week in Cambridge, t
 * Demo Scratch 3.0 ROS - presentation Masuru Shimizu
 
 ### Thursday  day March 21 - Building an interface ###
+* [Approaches to build the bridge from Cospace robot to Virtual Rescue robot competition](http://ce.sharif.edu/~reyhanehpahlevan/Robocup/BUILDING%20A%20BRIDGE%20TO%20ROBOT%20COSPACE.pdf) - presentation Fatemeh Pahlevan Aghababa, Amirreza Kabiri
+* [Overview of Cospace challenges](http://ce.sharif.edu/~reyhanehpahlevan/Robocup/BUILDING%20A%20BRIDGE%20TO%20ROBOT%20COSPACE.pdf) - presentation Fatemeh Pahlevan Aghababa, Amirreza Kabiri
 
 ### Friday March 22 - Testing an interface ###
 
