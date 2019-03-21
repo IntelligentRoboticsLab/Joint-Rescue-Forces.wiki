@@ -1,0 +1,44 @@
+# Installation Instructions #
+
+The optimal chain is not defined yet, so at the end only a subset of these packages will be used. We are researching for instance the following the following chains:
+
+* Scratch -> ROS -> Gazebo
+* Blocky -> Python -> ROS -> Webots
+* Matlab Live Script -> ROS -> Gazebo
+
+## Other operating systems ##
+
+These are the instructions for  Windows. Unfortunately there are no instructions for the  Mac.
+There are instructions for the recommended platform: Linux.
+
+## ROS for Windows ##
+
+It is possible to ROS for Windows, but the support for the GUI tools is limited. The instructions on [the ROS wiki](http://wiki.ros.org/Installation/Windows) also work for ROS Kinetic.
+
+* Check if you have recent version of Windows 10. If you are in doubt, [which version is installed](https://janbernloehr.de/2017/06/10/ros-windows) go to Settings -> System -> About and check that you have at least Version 1703.
+* In Powershell, Enable-WindowsOptionalFeature by following [these instructions](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
+* Download Ubuntu as App from the Microsoft Store.
+
+If you receive Ubuntu 18.04, then [Gazebo](http://gazebosim.org/tutorials?tut=ros_wrapper_versions) the combination 18.04 - ROS Melodic - Gazebo 9.x is probably your best choice (but not yet tested). So, in that case continue to follow [the instructions of Jan Bernlöhr](https://janbernloehr.de/2017/06/10/ros-windows), which are based on ROS Melodic.
+
+## Install ROS Kinetic **
+
+* Open the Ubuntu App, which will give you a bash-terminal.
+* Type in this terminal the following commands
+* sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+* sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 421C365BD9FF1F717815A3895523BAEEB01FA116
+* sudo apt update
+* sudo apt install -y ros-kinetic-desktop-full
+* sudo apt-get install rosbash
+* sudo rosdep init
+* rosdep update
+* source /opt/ros/kinetic/setup.bash
+
+## Gazebo 7.x ##
+
+Continue with the installation of the latest production version of Gazebo (gazebo7 is part of ROS Kinetic):
+
+* sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu-stable `lsb_release -cs` main" > /etc/apt/sources.list.d/gazebo-stable.list'
+* wget http://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -
+* sudo apt-get update
+* sudo apt-get install ros-kinetic-gazebo-ros-pkgs 
