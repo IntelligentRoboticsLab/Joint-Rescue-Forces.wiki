@@ -16,6 +16,13 @@ We recommend to use Linux if in doubt.
 
 https://cyberbotics.com/#download (Windows / Mac / Linux)
 
+Webots provides the ability to interface through:
+* C -> Webots
+* MatLab -> Webots
+* Python -> ROS -> Webots
+* Blockly -> ROS -> Webots  (limited Blockly -> ROS support)
+* Blockly -> Python -> Webots
+
 ## Octave ##
 
 https://www.gnu.org/software/octave/#install (Windows / Mac / Linux)
