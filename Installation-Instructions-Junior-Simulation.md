@@ -16,6 +16,10 @@ We recommend to use Linux if in doubt.
 
 https://cyberbotics.com/#download (Windows / Mac / Linux)
 
+## Octave ##
+
+https://www.gnu.org/software/octave/#install (Windows / Mac / Linux)
+
 
 
 
