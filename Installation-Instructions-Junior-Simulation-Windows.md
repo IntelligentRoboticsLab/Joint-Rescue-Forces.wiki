@@ -9,7 +9,7 @@ The optimal chain is not defined yet, so at the end only a subset of these packa
 ## Other operating systems ##
 
 These are the instructions for  Windows. Unfortunately there are no instructions for the  Mac.
-There are instructions for the recommended platform: Linux.
+There are instructions for the recommended platform: [Linux](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/wiki/Installation-Instructions-Junior-Simulation-Linux).
 
 ## ROS for Windows ##
 
