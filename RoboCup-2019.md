@@ -14,6 +14,7 @@ The material of the workshop was created during the working week in Cambridge, t
 
 ### Friday March 22 - Testing an interface ###
 * [Discussion over the role of the simulation platform](https://drive.google.com/file/d/1eCJidT3j5I6ryn4hXtEB-n_zh-m5u7RI/view?usp=sharing)- presentation & Discussion Josie, Arnoud, Masaru
+* [Demo of Webots example world & challenge](https://drive.google.com/open?id=1FsSaW12AYyXYomAteyw7UmDTRHMMXp_M)
 
 ### Saturday March 23 - Building the workshop ###
 
