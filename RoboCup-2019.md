@@ -5,7 +5,7 @@ The material of the workshop was created during the working week in Cambridge, t
 ### Wednesday March 20 - Preparing the infrastructure ###
 * [Junior Robots to the Rescue](https://staff.fnwi.uva.nl/a.visser/activities/robocup/RoboCup2019/RoboCupJuniorRescue2019.pdf) - presentation Arnoud Visser
 * [Demo CoSpace](https://drive.google.com/file/d/1_4BCnYw6EXRo2fEEUSI6ttTDjNJUNSWC/view?usp=sharing) - presentation Josie Hughes
-* Demo Scratch 3.0 ROS - presentation Masuru Shimizu
+* Demo Scratch 3.0 ROS - presentation Masaru Shimizu
 
 ### Thursday  day March 21 - Building an interface ###
 * [Approaches to build the bridge from Cospace robot to Virtual Rescue robot competition](http://ce.sharif.edu/~reyhanehpahlevan/Robocup/BUILDING%20A%20BRIDGE%20TO%20ROBOT%20COSPACE.pdf) - presentation Fatemeh Pahlevan Aghababa, Amirreza Kabiri
