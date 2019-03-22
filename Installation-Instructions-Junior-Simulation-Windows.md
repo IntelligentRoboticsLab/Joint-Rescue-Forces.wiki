@@ -29,14 +29,6 @@ If you receive Ubuntu 18.04, then [Gazebo](http://gazebosim.org/tutorials?tut=ro
 * sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 421C365BD9FF1F717815A3895523BAEEB01FA116
 * sudo apt update
 * sudo apt install -y ros-kinetic-desktop-full
-
-## Gazebo for Windows ##
-
-A complete other approach is to install Gazebo natively on Windows. Note that this requires 30 Gb free space and that the instructions are not completely worked out.
-
-* Follow the instructions at http://gazebosim.org/tutorials?tut=install_on_windows
-* Instead of Qt 4.8, download http://packages.osrfoundation.org/win32/deps/qt-opensource-windows-x86-msvc2015_64-5.7.0.zip
-* For protobuf 2.6, download http://packages.osrfoundation.org/win32/deps/protobuf-2.6.0-cmake3.5-win64-vc12.zip 
 * sudo apt-get install rosbash
 * sudo rosdep init
 * rosdep update
@@ -50,3 +42,11 @@ Continue with the installation of the latest production version of Gazebo (gazeb
 * wget http://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -
 * sudo apt-get update
 * sudo apt-get install ros-kinetic-gazebo-ros-pkgs 
+
+## Gazebo for Windows ##
+
+Instead of installing it in Ubuntu for Windows, one could also install Gazebo natively on Windows. Note that this requires 30 Gb free space and that the instructions are not completely worked out.
+
+* Follow the instructions at http://gazebosim.org/tutorials?tut=install_on_windows
+* Instead of Qt 4.8, download http://packages.osrfoundation.org/win32/deps/qt-opensource-windows-x86-msvc2015_64-5.7.0.zip
+* For protobuf 2.6, download http://packages.osrfoundation.org/win32/deps/protobuf-2.6.0-cmake3.5-win64-vc12.zip 
