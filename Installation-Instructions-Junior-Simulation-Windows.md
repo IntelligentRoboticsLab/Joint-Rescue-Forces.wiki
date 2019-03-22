@@ -21,7 +21,7 @@ It is possible to ROS for Windows, but the support for the GUI tools is limited.
 
 If you receive Ubuntu 18.04, then [Gazebo](http://gazebosim.org/tutorials?tut=ros_wrapper_versions) the combination 18.04 - ROS Melodic - Gazebo 9.x is probably your best choice (but not yet tested). So, in that case continue to follow [the instructions of Jan Bernlöhr](https://janbernloehr.de/2017/06/10/ros-windows), which are based on ROS Melodic.
 
-## Install ROS Kinetic **
+## Install ROS Kinetic ##
 
 * Open the Ubuntu App, which will give you a bash-terminal.
 * Type in this terminal the following commands
@@ -29,6 +29,14 @@ If you receive Ubuntu 18.04, then [Gazebo](http://gazebosim.org/tutorials?tut=ro
 * sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 421C365BD9FF1F717815A3895523BAEEB01FA116
 * sudo apt update
 * sudo apt install -y ros-kinetic-desktop-full
+
+## Gazebo for Windows ##
+
+A complete other approach is to install Gazebo natively on Windows. Note that this requires 30 Gb free space and that the instructions are not completely worked out.
+
+* Follow the instructions at http://gazebosim.org/tutorials?tut=install_on_windows
+* Instead of Qt 4.8, download http://packages.osrfoundation.org/win32/deps/qt-opensource-windows-x86-msvc2015_64-5.7.0.zip
+* For protobuf 2.6, download http://packages.osrfoundation.org/win32/deps/protobuf-2.6.0-cmake3.5-win64-vc12.zip 
 * sudo apt-get install rosbash
 * sudo rosdep init
 * rosdep update
