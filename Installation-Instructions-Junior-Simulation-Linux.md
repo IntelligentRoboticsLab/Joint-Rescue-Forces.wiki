@@ -1,6 +1,6 @@
 # Installation Instructions #
 
-The optimal chain is not defined yet, so at the end only a subset of these packages will be used. We are researching for instance the following the following chains:
+The optimal chain is not defined yet, so at the end only a subset of these packages will be used. We are researching [at the workweek in Cambridge](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/wiki/RoboCup-2019) for instance the following the following chains:
 
 * Scratch -> ROS -> Gazebo
 * Blocky -> Python -> ROS -> Webots
