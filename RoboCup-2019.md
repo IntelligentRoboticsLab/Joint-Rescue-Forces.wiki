@@ -1,6 +1,6 @@
 In 2019 researchers of the major RoboCup Rescue Simulation League will a workshop at the RoboCup in Sydney, Australia. The preparations of this workshop are collected on the repository of the [the Joint-Rescue-Forces](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/wiki).
 
-The material of the workshop was created during the working week in Cambridge, thanks to a collaboration support of the RoboCup Federation. Installation instructions for the needed software can be found at [the wiki](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/wiki/Installation-Instructions-Junior-Simulation). The minutes of this working week can be found in [the CoSpace branch of the code](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/tree/CoSpace). Background material and links can be found [at a seperate page](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/wiki/CoSpace-links). The schedule of the week is for the moment:
+The material of the workshop was created during the working week in Cambridge, thanks to a collaboration support of the RoboCup Federation. Installation instructions for the needed software can be found at [the wiki](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/wiki/Installation-Instructions-Junior-Simulation). The minutes of this working week can be found in [the CoSpace branch of the code](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/tree/CoSpace). Background material and links can be found [at a seperate page](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/wiki/CoSpace-links). The [schedule of the week](https://docs.google.com/spreadsheets/d/1aOpJNED1pMikvscKqvdua_OCzDmiWC3mMVLrz8DWRGU/) is for the moment:
 
 ### Wednesday March 20 - Preparing the infrastructure ###
 * [Junior Robots to the Rescue](https://staff.fnwi.uva.nl/a.visser/activities/robocup/RoboCup2019/RoboCupJuniorRescue2019.pdf) - presentation Arnoud Visser
@@ -8,8 +8,8 @@ The material of the workshop was created during the working week in Cambridge, t
 * Demo Scratch 3.0 ROS - presentation Masuru Shimizu
 
 ### Thursday  day March 21 - Building an interface ###
-* [Approaches to build the bridge from Cospace robot to Virtual Rescue robot competition](http://ce.sharif.edu/~reyhanehpahlevan/Robocup/BUILDING%20A%20BRIDGE%20TO%20ROBOT%20COSPACE.pdf) - presentation Fatemeh Pahlevan Aghababa, Amirreza Kabiri
-* [Overview of Cospace challenges](http://ce.sharif.edu/~reyhanehpahlevan/Robocup/BUILDING%20A%20BRIDGE%20TO%20ROBOT%20COSPACE.pdf) - presentation Fatemeh Pahlevan Aghababa, Amirreza Kabiri
+* [Overview of Cospace challenges - Approaches to build the bridge from Cospace robot to Virtual Rescue robot competition](http://ce.sharif.edu/~reyhanehpahlevan/Robocup/BUILDING%20A%20BRIDGE%20TO%20ROBOT%20COSPACE.pdf) - presentation Fatemeh Pahlevan Aghababa, Amirreza Kabiri
+
 
 ### Friday March 22 - Testing an interface ###
 
