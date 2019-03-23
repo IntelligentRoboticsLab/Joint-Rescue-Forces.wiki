@@ -18,6 +18,7 @@ The material of the workshop was created during the working week in Cambridge, t
 
 ### Saturday March 23 - Building the workshop ###
 * [Provisional Road Map from Junior to Major](https://drive.google.com/file/d/1S8o82a_rHEf2XqzfdoNGCywQB7Tap6Gs/view?usp=sharing)
+* [Webots introduction & resources](https://jaehughes.github.io/SimPlus/) - Webots introduction started
 
 ### Sunday March 24 - Creating the tutorials ###
 
