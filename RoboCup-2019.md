@@ -1,6 +1,6 @@
 In 2019 researchers of the major RoboCup Rescue Simulation League will a workshop at the RoboCup in Sydney, Australia. The preparations of this workshop are collected on the repository of the [the Joint-Rescue-Forces](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/wiki).
 
-The material of the workshop was created during the working week in Cambridge, thanks to a collaboration support of the RoboCup Federation. Installation instructions for the needed software can be found at [the wiki](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/wiki/Installation-Instructions-Junior-Simulation). The minutes of this working week can be found in [the CoSpace branch of the code](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/tree/CoSpace). Background material and links can be found [at a separate page](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/wiki/CoSpace-links). The [schedule of the week](https://docs.google.com/spreadsheets/d/1aOpJNED1pMikvscKqvdua_OCzDmiWC3mMVLrz8DWRGU/) is for the moment:
+The material of the workshop was created during the working week in Cambridge, thanks to collaboration support of the RoboCup Federation. Installation instructions for the needed software can be found at [the wiki](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/wiki/Installation-Instructions-Junior-Simulation). The minutes of this working week can be found in [the CoSpace branch of the code](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/tree/CoSpace). Background material and links can be found [at a separate page](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/wiki/CoSpace-links). The [schedule of the week](https://docs.google.com/spreadsheets/d/1aOpJNED1pMikvscKqvdua_OCzDmiWC3mMVLrz8DWRGU/) is for the moment:
 
 ### Wednesday March 20 - Preparing the infrastructure ###
 * [Junior Robots to the Rescue](https://staff.fnwi.uva.nl/a.visser/activities/robocup/RoboCup2019/RoboCupJuniorRescue2019.pdf) - presentation Arnoud Visser
@@ -15,11 +15,12 @@ The material of the workshop was created during the working week in Cambridge, t
 ### Friday March 22 - Testing an interface ###
 * [Discussion over the role of the simulation platform](https://drive.google.com/file/d/1eCJidT3j5I6ryn4hXtEB-n_zh-m5u7RI/view?usp=sharing)- presentation & Discussion Josie, Arnoud, Masaru
 * [Demo of Webots example world & challenge](https://drive.google.com/open?id=1FsSaW12AYyXYomAteyw7UmDTRHMMXp_M)
-* Demo of Gazebo-ROS version example world & challenge:[png](img/CoSpaceInGazeboROS_V0p7.png),[mp4](img/CoSpaceInGazeboROS_V0p5.mp4)
+* Demo of Gazebo-ROS version example world & challenge:[mp4](img/CoSpaceInGazeboROS_V0p5.mp4)
 
 ### Saturday March 23 - Building the workshop ###
 * [Provisional Road Map from Junior to Major](https://drive.google.com/file/d/1S8o82a_rHEf2XqzfdoNGCywQB7Tap6Gs/view?usp=sharing)
 * [Webots introduction & resources](https://jaehughes.github.io/SimPlus/) - Webots introduction started
+* Progress of Gazebo-ROS version example world & challenge:[png](img/CoSpaceInGazeboROS_V0p7.png)
 
 ### Sunday March 24 - Creating the tutorials ###
 
