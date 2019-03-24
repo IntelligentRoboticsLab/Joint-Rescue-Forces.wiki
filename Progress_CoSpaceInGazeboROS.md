@@ -22,12 +22,17 @@
         * rostopic pub -1 /ROBOT_1/led_switch std_msgs/Byte -- '3'
   * Controle moving of a robot from ROS topic
       * /ROBOT_1/cmd_vel and /ROBOT_2/cmd_vel: DONE
+
+* Objects
+  * Changing pose of the model: <-- Currently I am tackling this.
+
 * Game Fields
   * 180cm X 240cm
     * Walls: DONE
     * Floor:
       * A model with a texture: DONE
     * Obstacles: DONE
+
 * Game Manager
   * At initializing a game:
     * Reading information from the texture of the floor: <-- not yet
