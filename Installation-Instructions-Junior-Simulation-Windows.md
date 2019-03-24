@@ -18,7 +18,7 @@ https://cyberbotics.com/#download (Windows / Mac / Linux)
 Webots provides the ability to interface through:
 * C -> Webots
 * [MatLab](https://www.cyberbotics.com/doc/guide/using-matlab) -> Webots
-* Python -> ROS -> Webots
+* Python -> [ROS](https://cyberbotics.com/doc/guide/tutorial-7-using-ros) -> Webots
 * Blockly -> ROS -> Webots  (limited Blockly -> ROS support)
 * Blockly -> Python -> Webots
 
