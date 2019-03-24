@@ -49,6 +49,9 @@
     * Spawning single robot on a sample game field: DONE
     * Spawning two robots on a sample game field: DONE
 
+* Things for the tutorials
+  * Items are unknown....
+
 ## Details or descriptions of plugins  
 ### libchange_body_color.so  
 ### libchange_led_color.so  
