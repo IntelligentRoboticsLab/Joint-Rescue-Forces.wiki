@@ -34,6 +34,10 @@
     * Set indicators on a scoring board at detecting an object: <-- not yet
   * At depositing objects:
     * Reset indicators on a scoring board at detecting an object: <-- not yet
+* Things for the demonstrations
+  * Launch files:
+    * Spawning single robot on a sample game field: DONE
+    * Spawning two robots on a sample game field: DONE
 
 ## Details or descriptions of plugins  
 ### libchange_body_color.so  
