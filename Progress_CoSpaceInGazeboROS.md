@@ -13,7 +13,7 @@
     * LED
       * Brinking: DONE
         * Plugin(libchange_led_color.so): DONE
-      * Brinking at finding a tile automatically: <-- not yet
+      * Brinking at finding a object automatically: <-- not yet
   * Controllable from ROS topic
       * /ROBOT_1/cmd_vel and /ROBOT_2/cmd_vel: DONE
 * Game Fields
@@ -25,15 +25,15 @@
 * Game Manager
   * At initializing a game:
     * Reading information from the texture of the floor: <-- not yet
-  * At detecting a tile:
-    * Detecting of the detecting a tile of a robot: <-- not yet
-    * Flashing the LED of the robot at detecting a tile: <-- not yet
-  * Detecting the waiting of the robot after the detecting a tile: <-- not yet
+  * At detecting an object:
+    * Detecting of the detecting an object of a robot: <-- not yet
+    * Flashing the LED of the robot at detecting an object: <-- not yet
+  * Detecting the waiting of the robot after the detecting an object: <-- not yet
   * After detecting the waiting of the robot:
-    * Detected tile disappearing and moving new location: <-- not yet
-    * Set indicators on a scoring board at detecting a tile: <-- not yet
-  * At depositing tiles:
-    * Reset indicators on a scoring board at detecting a tile: <-- not yet
+    * Detected object disappearing and moving new location: <-- not yet
+    * Set indicators on a scoring board at detecting an object: <-- not yet
+  * At depositing objects:
+    * Reset indicators on a scoring board at detecting an object: <-- not yet
 
 ## Details or descriptions of plugins  
 ### libchange_body_color.so  
