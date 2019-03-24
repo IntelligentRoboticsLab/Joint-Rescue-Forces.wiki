@@ -49,6 +49,10 @@
   * When a robot detects a trap:
     * Clear collected objects: <-- not yet
 
+* Automatic Scoring:
+  * Calculate the score: <-- not yet
+  * Output the score from a topic: <-- not yet
+
 * Things for the demonstrations
   * Launch files:
     * Spawning single robot on a sample game field: DONE
