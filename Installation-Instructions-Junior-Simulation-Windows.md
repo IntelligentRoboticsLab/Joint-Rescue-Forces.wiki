@@ -59,24 +59,14 @@ Instead of installing it in Ubuntu for Windows, one could also install Gazebo na
 
 An example of such BUILD ERROR summary:
 
--- BUILD ERRORS: These must be resolved before compiling.
-
--- Missing: Unable to find libfreeimage
-
--- Missing: SDF version >=6. Required for reading and writing SDF files.
-
--- Boost not found. Please install thread system filesystem program_options regex iostreams date_time boost version 1.40.0 or higher.
-
--- Missing libdl: Required for plugins.
-
--- Missing libdl: Required for plugins.
-
--- Missing: Ignition msgs1 library (libignition-msgs-dev).
-
--- Missing: Ignition math (libignition-math4-dev)
-
--- Missing: Ignition Transport (libignition-transport4-dev)
-
--- Missing: libqwt-dev. Required for plotting.
-
+-- BUILD ERRORS: These must be resolved before compiling.<br>
+-- Missing: Unable to find libfreeimage<br>
+-- Missing: SDF version >=6. Required for reading and writing SDF files.<br>
+-- Boost not found. Please install thread system filesystem program_options regex iostreams date_time boost version 1.40.0 or higher.<br>
+-- Missing libdl: Required for plugins.<br>
+-- Missing libdl: Required for plugins.<br>
+-- Missing: Ignition msgs1 library (libignition-msgs-dev).<br>
+-- Missing: Ignition math (libignition-math4-dev)<br>
+-- Missing: Ignition Transport (libignition-transport4-dev)<br>
+-- Missing: libqwt-dev. Required for plotting.<br>
 -- END BUILD ERRORS 
