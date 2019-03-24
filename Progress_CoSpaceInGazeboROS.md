@@ -13,7 +13,8 @@
     * LED
       * Brinking: DONE
         * Plugin(libchange_led_color.so): DONE
-      * Brinking at finding a object automatically: <-- not yet
+      * Brinking pattern 1 (On:1sec, Off:1sec, On:1sec, Off:1sec, On:1sec, Off): DONE
+      * Brinking pattern 2 (On:3sec, Off): DONE
   * Controllable from ROS topic
       * /ROBOT_1/cmd_vel and /ROBOT_2/cmd_vel: DONE
 * Game Fields
@@ -25,15 +26,19 @@
 * Game Manager
   * At initializing a game:
     * Reading information from the texture of the floor: <-- not yet
-  * At detecting an object:
-    * Detecting of the detecting an object of a robot: <-- not yet
-    * Flashing the LED of the robot at detecting an object: <-- not yet
-  * Detecting the waiting of the robot after the detecting an object: <-- not yet
-  * After detecting the waiting of the robot:
-    * Detected object disappearing and moving new location: <-- not yet
-    * Set indicators on a scoring board at detecting an object: <-- not yet
-  * At depositing objects:
-    * Reset indicators on a scoring board at detecting an object: <-- not yet
+  * Collecting objects and depositing objects:
+    * When a robot detects an object:
+      * Detecting of the detecting an object of a robot: <-- not yet
+      * Flashing the LED of the robot at detecting an object: <-- not yet
+    * At detecting the waiting of the robot after the detecting an object: <-- not yet
+    * After detecting the waiting of the robot:
+      * Detected object disappearing and moving new location: <-- not yet
+      * Set indicators on a scoring board at detecting an object: <-- not yet
+    * At depositing objects:
+      * Reset indicators on a scoring board at detecting an object: <-- not yet
+  * When a robot detects a trap:
+    * Clear collected objects: <-- not yet
+
 * Things for the demonstrations
   * Launch files:
     * Spawning single robot on a sample game field: DONE
