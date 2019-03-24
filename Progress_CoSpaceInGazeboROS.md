@@ -1,4 +1,4 @@
-# Progress of the package: CoSapce In Gazebo-ROS  
+# Progress of developing the package: CoSapce In Gazebo-ROS  
 
 ## Goals
 * Robots  
