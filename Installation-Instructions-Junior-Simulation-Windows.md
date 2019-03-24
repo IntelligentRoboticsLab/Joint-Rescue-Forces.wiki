@@ -47,6 +47,36 @@ Continue with the installation of the latest production version of Gazebo (gazeb
 
 Instead of installing it in Ubuntu for Windows, one could also install Gazebo natively on Windows. Note that this requires 30 Gb free space and that the instructions are not completely worked out.
 
+* Start with [installing GTK](https://www.gtk.org/download/windows.php) via the vcpkg option. 
+* vcpkg will install several packages, one of them is glib_x64-windows. Add the glib_x64-windows\bin to your PATH (Advanced system Settings -> Environment Variables).
+* With those packages, you can make [pkg-config](https://www.freedesktop.org/wiki/Software/pkg-config/), which is used by the cmake scripts.
+
 * Follow the instructions at http://gazebosim.org/tutorials?tut=install_on_windows
 * Instead of Qt 4.8, download http://packages.osrfoundation.org/win32/deps/qt-opensource-windows-x86-msvc2015_64-5.7.0.zip
 * For protobuf 2.6, download http://packages.osrfoundation.org/win32/deps/protobuf-2.6.0-cmake3.5-win64-vc12.zip 
+
+* The essential step is editing/calling the configure.bat script in gazebo. In this configure.bat script all locations of all libraries are indicated. Once called, the script will summarize a number of BUILD WARNINGS and BUILD ERRORS. The BUILD ERRORS are the open issues to be resolved.
+
+An example of such BUILD ERROR summary:
+
+-- BUILD ERRORS: These must be resolved before compiling.
+
+-- Missing: Unable to find libfreeimage
+
+-- Missing: SDF version >=6. Required for reading and writing SDF files.
+
+-- Boost not found. Please install thread system filesystem program_options regex iostreams date_time boost version 1.40.0 or higher.
+
+-- Missing libdl: Required for plugins.
+
+-- Missing libdl: Required for plugins.
+
+-- Missing: Ignition msgs1 library (libignition-msgs-dev).
+
+-- Missing: Ignition math (libignition-math4-dev)
+
+-- Missing: Ignition Transport (libignition-transport4-dev)
+
+-- Missing: libqwt-dev. Required for plotting.
+
+-- END BUILD ERRORS 
