@@ -11,12 +11,15 @@
     * Two color sensors: DONE
   * Indicator
     * LED
-      * Brinking: DONE
-        * Plugin(libchange_led_color.so): DONE
-      * Brinking pattern 1 (On:1sec, Off:1sec, On:1sec, Off:1sec, On:1sec, Off): DONE
+      * Plugin(libchange_led_color.so): DONE
+      * Turn Off: DONE
+        * rostopic pub -1 /ROBOT_1/led_switch std_msgs/Byte -- '0'
+      * Turn On: DONE
         * rostopic pub -1 /ROBOT_1/led_switch std_msgs/Byte -- '1'
-      * Brinking pattern 2 (On:3sec, Off): DONE
+      * Brinking pattern 1 (On:1sec, Off:1sec, On:1sec, Off:1sec, On:1sec, Off): DONE
         * rostopic pub -1 /ROBOT_1/led_switch std_msgs/Byte -- '2'
+      * Brinking pattern 2 (On:3sec, Off): DONE
+        * rostopic pub -1 /ROBOT_1/led_switch std_msgs/Byte -- '3'
   * Controle moving of a robot from ROS topic
       * /ROBOT_1/cmd_vel and /ROBOT_2/cmd_vel: DONE
 * Game Fields
