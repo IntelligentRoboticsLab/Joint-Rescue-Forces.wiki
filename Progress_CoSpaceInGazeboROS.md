@@ -15,7 +15,7 @@
         * Plugin(libchange_led_color.so): DONE
       * Brinking pattern 1 (On:1sec, Off:1sec, On:1sec, Off:1sec, On:1sec, Off): DONE
       * Brinking pattern 2 (On:3sec, Off): DONE
-  * Controllable from ROS topic
+  * Controle moving of a robot from ROS topic
       * /ROBOT_1/cmd_vel and /ROBOT_2/cmd_vel: DONE
 * Game Fields
   * 180cm X 240cm
