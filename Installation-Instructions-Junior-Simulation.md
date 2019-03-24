@@ -23,6 +23,10 @@ Webots provides the ability to interface through:
 * Blockly -> ROS -> Webots  (limited Blockly -> ROS support)
 * Blockly -> Python -> Webots
 
+## Matlab ##
+
+RoboCup teams can get a license by sending a request for  [complimentary software](https://www.mathworks.com/academia/student-competitions/robocup-junior.html) to the sponsor of RoboCup MathWorks (Windows / Mac / Linux).
+
 ## Octave ##
 
 https://www.gnu.org/software/octave/#install (Windows / Mac / Linux)
