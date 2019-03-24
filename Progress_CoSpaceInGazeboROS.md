@@ -24,7 +24,11 @@
       * /ROBOT_1/cmd_vel and /ROBOT_2/cmd_vel: DONE
 
 * Objects
-  * Changing pose of the model: <-- Currently I am tackling this.
+  * Changing pose of the model: 
+    * Plugin(libchange_object_pose.so): DONE
+    * test environment: DONE
+      * roslaunch csrobot_ros test_object_moving.launch
+      * rostopipub -1 /Object0/pose geometry_msgs/Pose -- '[0.5, 0.5, 0]' '[0, 0, 0, 0]'
 
 * Game Fields
   * 180cm X 240cm
