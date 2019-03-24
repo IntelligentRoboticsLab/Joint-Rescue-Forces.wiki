@@ -16,7 +16,7 @@ The material of the workshop was created during the working week in Cambridge, t
 * [Discussion over the role of the simulation platform](https://drive.google.com/file/d/1eCJidT3j5I6ryn4hXtEB-n_zh-m5u7RI/view?usp=sharing)- presentation & Discussion Josie, Arnoud, Masaru
 * [Demo of Webots example world & challenge](https://drive.google.com/open?id=1FsSaW12AYyXYomAteyw7UmDTRHMMXp_M)
 * Demo of Gazebo-ROS version example world & challenge:  
-[Download from here](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/wiki/img/CoSpaceInGazeboROS_V0p5.mp4)
+[Download from here](wiki/img/CoSpaceInGazeboROS_V0p5.mp4)
 
 ### Saturday March 23 - Building the workshop ###
 * [Provisional Road Map from Junior to Major](https://drive.google.com/file/d/1S8o82a_rHEf2XqzfdoNGCywQB7Tap6Gs/view?usp=sharing)
