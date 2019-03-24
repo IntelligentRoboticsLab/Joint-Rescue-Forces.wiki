@@ -11,6 +11,17 @@ The optimal chain is not defined yet, so at the end only a subset of these packa
 These are the instructions for  Windows. Unfortunately there are no instructions for the  Mac.
 There are instructions for the recommended platform: [Linux](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/wiki/Installation-Instructions-Junior-Simulation-Linux).
 
+## Webots ##
+
+https://cyberbotics.com/#download (Windows / Mac / Linux)
+
+Webots provides the ability to interface through:
+* C -> Webots
+* MatLab -> Webots
+* Python -> ROS -> Webots
+* Blockly -> ROS -> Webots  (limited Blockly -> ROS support)
+* Blockly -> Python -> Webots
+
 ## ROS for Windows ##
 
 It is possible to ROS for Windows, but the support for the GUI tools is limited. The instructions on [the ROS wiki](http://wiki.ros.org/Installation/Windows) also work for ROS Kinetic.
