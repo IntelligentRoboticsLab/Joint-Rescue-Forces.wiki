@@ -55,7 +55,12 @@
     * Spawning two robots on a sample game field: DONE
 
 * Things for the tutorials
-  * Items are unknown....
+  * Blockly tutorial:
+    * Sample programs: <-- not yet
+    * Tutorial Documents: <-- not yet
+  * Scratch tutorial:
+    * Sample programs: <-- not yet
+    * Tutorial Documents: <-- not yet
 
 ## Details or descriptions of plugins  
 ### libchange_body_color.so  
