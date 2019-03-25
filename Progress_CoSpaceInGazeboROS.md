@@ -9,6 +9,7 @@
     * Camera: DONE
     * Three distance sensors: DONE
     * Two color sensors: DONE
+    * Thermal Sensor for detecting victims and investigating the status of a victim: <-- not yet
   * Indicator
     * LED
       * Plugin(libchange_led_color.so): DONE
