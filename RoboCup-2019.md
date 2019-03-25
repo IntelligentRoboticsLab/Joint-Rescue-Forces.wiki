@@ -24,6 +24,7 @@ The material of the workshop was created during the working week in Cambridge, t
 
 ### Sunday March 24 - Creating the tutorials ###
 * [Demo Webots competition field & game control](https://drive.google.com/file/d/1Jfmz6uVUh-14VHX-AXh4gbR7ycP4Gq1C/view?usp=sharing) (unfortunately the video is missing the score board!)
+* [Matlab Live Script](https://staff.fnwi.uva.nl/a.visser/research/roboresc/2019/matlab_tcpip_webots.mlx) to control remotely a Kephera robot started in Webots, as described in [the Webots tutorial](https://www.cyberbotics.com/doc/guide/interfacing-webots-to-third-party-software-with-tcp-ip).
 
 
 ### Monday March 25 - Wrapping up ###
