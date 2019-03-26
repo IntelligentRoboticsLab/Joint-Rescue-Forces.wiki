@@ -29,6 +29,8 @@ The material of the workshop was created during the working week in Cambridge, t
 
 ### Monday March 25 - Wrapping up ###
 
+### Tuesday March 26 - Planning ###
+* [Pathway for Rescue Simulation 2019-2021](https://drive.google.com/file/d/1SR7Gj9rKrMKwVC2ZqcpM0L7VHc790f5i/view?usp=sharing)
 
 Our approach is summarized with a poster:
 
