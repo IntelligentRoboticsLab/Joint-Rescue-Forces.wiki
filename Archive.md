@@ -2,9 +2,11 @@
 
 The Joint Rescue Forces has been active in the RoboCup Rescue Simulation since 2008. It has been a cooperation between researchers from different universities. 
 
-* Joshie Hughes, Cambridge Univerity, United Kingdom
+* Josie Hughes, Cambridge Univerity, United Kingdom
 * Francesco Amigoni, Politecnico di Milano, Italy
 * Masaru Shimizu, Chukyo University, Nagoya, Japan
+* Fatemeh Pahlevan Aghababa, Sharif Univerity of Technology, Iran
+* Amirreza Kabiri, Amirkabir University of Technology, Iran
 * Nate Koenig, Open Source Robotics Foundation, San Francisco, USA
 * Tomoichi Takahashi, Meijo University, Nagoya, Japan
 * Victor Spirin, Oxford University, United Kingdom
@@ -12,7 +14,7 @@ The Joint Rescue Forces has been active in the RoboCup Rescue Simulation since 2
 * Stephen Cameron, Oxford University, United Kingdom
 * Arnoud Visser, Universiteit van Amsterdam, The Netherlands
 
-The last years the Joint Rescue Forces has participates mainly in the Infrastructure competition. For this competition they always published their ideas in a paper and the accompanying code.
+The last years the Joint Rescue Forces has participated mainly in the Infrastructure competition. For this competition, they always published their ideas in a paper and the accompanying code.
 
 * RoboCup 2019, - [The Bridge to CoSpace Workshop](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/wiki/RoboCup-2019)
 * RoboCup 2018, - [Machine Learning to the Rescue Workshop](https://github.com/IntelligentRoboticsLab/Joint-Rescue-Forces/wiki/RoboCup-2018)
