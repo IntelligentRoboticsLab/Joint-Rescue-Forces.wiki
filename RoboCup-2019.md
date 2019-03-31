@@ -35,3 +35,7 @@ The material of the workshop was created during the working week in Cambridge, t
 Our approach is summarized with a poster:
 
 ![Workshop Poster](https://staff.fnwi.uva.nl/a.visser/research/roboresc/2019/PosterCambridgeWorkshopRescueToCoSpace.png?w=540)
+
+Workshop photo:  
+
+![Workshop Photo](img/WorkshopPhoto.jpg)  
