@@ -13,23 +13,25 @@
   * Indicator
     * LED
       * Plugin(libchange_led_color.so): DONE
-      * Turn Off: DONE
-        * rostopic pub -1 /ROBOT_1/led_switch std_msgs/Byte -- '0'
-      * Turn On: DONE
-        * rostopic pub -1 /ROBOT_1/led_switch std_msgs/Byte -- '1'
-      * Brinking pattern 1 (On:1sec, Off:1sec, On:1sec, Off:1sec, On:1sec, Off): DONE
-        * rostopic pub -1 /ROBOT_1/led_switch std_msgs/Byte -- '2'
-      * Brinking pattern 2 (On:3sec, Off): DONE
-        * rostopic pub -1 /ROBOT_1/led_switch std_msgs/Byte -- '3'
+      * Turn Off: DONE  
+        $ rostopic pub -1 /ROBOT_1/led_switch std_msgs/Byte -- '0'
+      * Turn On: DONE  
+        $ rostopic pub -1 /ROBOT_1/led_switch std_msgs/Byte -- '1'
+      * Brinking pattern 1 (On:1sec, Off:1sec, On:1sec, Off:1sec, On:1sec, Off): DONE  
+        $ rostopic pub -1 /ROBOT_1/led_switch std_msgs/Byte -- '2'
+      * Brinking pattern 2 (On:3sec, Off): DONE  
+        $ rostopic pub -1 /ROBOT_1/led_switch std_msgs/Byte -- '3'
   * Controle moving of a robot from ROS topic
       * /ROBOT_1/cmd_vel and /ROBOT_2/cmd_vel: DONE
 
 * Objects
-  * Changing pose of the model: 
-    * Plugin(libchange_object_pose.so): DONE
-    * test environment: DONE
-      * roslaunch csrobot_ros test_object_moving.launch
-      * rostopipub -1 /Object0/pose geometry_msgs/Pose -- '[0.5, 0.5, 0]' '[0, 0, 0, 0]'
+  * Changing pose of the model:
+    * Plugin(libObject_Manager.so): DONE(Partly)  
+      * Replace objects in random: DONE  
+      * Avoiding collision with other objects: DONE  
+      * Avoiding collision with inhibit areas: DONE  
+        $ roslaunch csrobot_ros spawn_csrobot_ros_match.launch  
+        $ rostopic pub -1 /ObjectManager/cmd_objmgr std_msgs/Byte '1'  
 
 * Game Fields
   * 180cm X 240cm
