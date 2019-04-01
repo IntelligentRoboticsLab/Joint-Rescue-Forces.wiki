@@ -20,7 +20,7 @@ The material of the workshop was created during the working week in Cambridge, t
 ### Saturday March 23 - Building the workshop ###
 * [Provisional Road Map from Junior to Major](https://drive.google.com/file/d/1S8o82a_rHEf2XqzfdoNGCywQB7Tap6Gs/view?usp=sharing)
 * [Webots introduction & resources](https://jaehughes.github.io/SimPlus/) - Webots introduction started
-* Progress of Gazebo-ROS version example world & challenge:[png](img/CoSpaceInGazeboROS_V0p7.png)
+* Progress of Gazebo-ROS version example world & challenge:[png](img/CoSpaceInGazeboROS_V0p7.png) [mp4](img/PlaceObjectsInRandom.mp4)
 
 ### Sunday March 24 - Creating the tutorials ###
 * [Demo Webots competition field & game control](https://drive.google.com/file/d/1Jfmz6uVUh-14VHX-AXh4gbR7ycP4Gq1C/view?usp=sharing) (unfortunately the video is missing the score board!)
