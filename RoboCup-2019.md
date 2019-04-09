@@ -32,6 +32,17 @@ The material of the workshop was created during the working week in Cambridge, t
 ### Tuesday March 26 - Planning ###
 * [Pathway for Rescue Simulation 2019-2021](https://drive.google.com/file/d/1SR7Gj9rKrMKwVC2ZqcpM0L7VHc790f5i/view?usp=sharing)
 
+## After the workshop ##
+
+### Tuesday April 9 - Controling a ePuck2 ###
+* The wifi version of the epuck2-monitor is no longer available, so a new version is made, based on Qt5.7.
+* You could download [epuck2-wifi-monitor.zip](https://staff.fnwi.uva.nl/a.visser/research/roboresc/2019/epuck2-wifi-monitor.zip).
+* Unpack it in a folder on your Windows10 machine (64bits).
+* Start the monitor with the script `run-epuck2-wifi-monitor.bat`.
+* This monitor should work together with the [e-puck2_server sample](https://www.cyberbotics.com/doc/guide/epuck#samples) running on Webots (or on a real epuck2). To be tested.
+
+## Conclusion ##
+
 Our approach is summarized with a poster:
 
 ![Workshop Poster](https://staff.fnwi.uva.nl/a.visser/research/roboresc/2019/PosterCambridgeWorkshopRescueToCoSpace.png?w=540)
