@@ -34,7 +34,7 @@ The material of the workshop was created during the working week in Cambridge, t
 
 ## After the workshop ##
 
-### Tuesday April 9 - Controling a ePuck2 ###
+### Tuesday April 9 - Controlling an ePuck2 ###
 * The wifi version of the epuck2-monitor is no longer available at [www.e-puck.org](http://www.e-puck.org/index.php?option=com_content&view=article&id=55&Itemid=42), so I made a new version, based on Qt5.7.
 * You could download [epuck2-wifi-monitor.zip](https://staff.fnwi.uva.nl/a.visser/research/roboresc/2019/epuck2-wifi-monitor.zip).
 * Unpack it in a folder on your Windows10 machine (64bits).
