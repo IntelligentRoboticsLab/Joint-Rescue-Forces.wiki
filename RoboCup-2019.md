@@ -41,6 +41,9 @@ The material of the workshop was created during the working week in Cambridge, t
 * Start the monitor with the script `run-epuck2-wifi-monitor.bat`.
 * This monitor should work together with the [e-puck2_server sample](https://www.cyberbotics.com/doc/guide/epuck#samples) running on Webots (or on a real epuck2). To be tested.
 
+### Tursday April 11 - Controlling an ePuck2 ###
+* Tested the monitor. Could control the robot and read out the sensor values, except the camera images!
+
 ## Conclusion ##
 
 Our approach is summarized with a poster:
