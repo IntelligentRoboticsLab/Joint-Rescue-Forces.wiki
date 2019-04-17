@@ -15,7 +15,7 @@ The material of the workshop was created during the working week in Cambridge, t
 ### Friday March 22 - Testing an interface ###
 * [Discussion over the role of the simulation platform](https://drive.google.com/file/d/1eCJidT3j5I6ryn4hXtEB-n_zh-m5u7RI/view?usp=sharing)- presentation & Discussion Josie, Arnoud, Masaru
 * [Demo of Webots example world & challenge](https://drive.google.com/open?id=1FsSaW12AYyXYomAteyw7UmDTRHMMXp_M)
-* Demo of Gazebo-ROS version example world & challenge:[mp4](img/CoSpaceInGazeboROS_V0p5.mp4)
+* [Demo of Gazebo-ROS version example world & challenge](Progress_CoSpaceInGazeboROS.md):[mp4](img/CoSpaceInGazeboROS_V0p5.mp4)
 
 ### Saturday March 23 - Building the workshop ###
 * [Provisional Road Map from Junior to Major](https://drive.google.com/file/d/1S8o82a_rHEf2XqzfdoNGCywQB7Tap6Gs/view?usp=sharing)
@@ -43,6 +43,9 @@ The material of the workshop was created during the working week in Cambridge, t
 
 ### Tursday April 11 - Controlling an ePuck2 ###
 * Tested the monitor. Could control the robot and read out the sensor values, except the camera images!
+
+### Tursday April 11 - Add Scoring Board in CoSpace Gazebo-ROS version ###
+* Added the scoring boards and item indicators.[Item indicators looked from the ROBOT2 camera](img/ROBOT2_Camera_Image.png) , [Displayed Scores](img/ScoreBoard.jpg)
 
 ## Conclusion ##
 
