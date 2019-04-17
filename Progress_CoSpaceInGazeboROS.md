@@ -18,9 +18,9 @@
       * Turn On: DONE  
         $ rostopic pub -1 /ROBOT_1/led_switch std_msgs/Byte -- '1'
       * Brinking pattern 1 (On:1sec, Off:1sec, On:1sec, Off:1sec, On:1sec, Off): DONE  
-        $ rostopic pub -1 /ROBOT_1/led_switch std_msgs/Byte -- '2'
+        $ rostopic pub -1 /ROBOT_1/led_switch std_msgs/Byte -- '20'
       * Brinking pattern 2 (On:3sec, Off): DONE  
-        $ rostopic pub -1 /ROBOT_1/led_switch std_msgs/Byte -- '3'
+        $ rostopic pub -1 /ROBOT_1/led_switch std_msgs/Byte -- '30'
   * Controle moving of a robot from ROS topic
       * /ROBOT_1/cmd_vel and /ROBOT_2/cmd_vel: DONE
 
@@ -39,6 +39,30 @@
     * Floor:
       * A model with a texture: DONE
     * Obstacles: DONE
+
+* Scoring Boards
+  * Item indicators' topic name: DONE
+    * Item indicators for ROBOT_1
+      * Located right side of the field
+      * led11_color, led12_color, ...., led17_color
+      * Increasing number from center to the right
+      * Sample command: Change the most centered item indicator color into RED.
+        $ rostopic pub -1 /led11_color std_msgs/Byte '12'
+    * Item indicators for ROBOT_2
+      * Located left side of the field
+      * led21_color, led22_color, ...., led27_color
+      * Increasing number from center to the left
+      * Sample command: Change the most centered item indicator color into BLUE.
+        $ rostopic pub -1 /led21_color std_msgs/Byte '11'
+    * Colors and numbers
+      * 11:Blue, 12:Red, 13:Purple, 14:Green, 15:Cyan, 16:Yellow, 17:White, 10:Black
+  * Display scores: DONE
+    * Display ROBOT_1 score
+      * Sample command: Display "ROBOT1:100" over the right side item indicators.
+        $ gz marker -m 'action:ADD_MODIFY, type:TEXT, text:"ROBOT1:100", id:1, parent:"ScoreBoard1", pose:{position:{x:-0.4,y:0.0,z:0.5}},scale:{x:0.2,y:0.2,z:0.2}'
+    * Display ROBOT_2 score
+      * Sample command: Display "ROBOT2:300" over the right side item indicators.
+        $ gz marker -m 'action:ADD_MODIFY, type:TEXT, text:"ROBOT2:300", id:2, parent:"ScoreBoard2", pose:{position:{x:-0.4,y:0.0,z:0.5}},scale:{x:0.2,y:0.2,z:0.2}'
 
 * Game Manager
   * At initializing a game:
@@ -77,4 +101,4 @@
 ### libchange_body_color.so  
 ### libchange_led_color.so  
 
-Edit date: 24 Mar. 2019
+Edit date: 11 Apr. 2019
