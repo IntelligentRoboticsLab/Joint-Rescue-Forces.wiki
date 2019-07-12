@@ -57,6 +57,7 @@ The material of the workshop was created during the working week in Cambridge, t
 * [A simple code was generated to control the robots in V-REP by using Python-API](https://github.com/reyhanehpahlevan/V-REP_simplus/tree/master/python_samples/simple). 
 * [Demo of V-REP example word and challenge](http://yon.ir/XvHJB).
 * A more complex sample code which shows how the teams can create the world map could be found in [here](https://github.com/reyhanehpahlevan/V-REP_simplus/tree/master/python_samples/complex).
+* V-REP-simplus GitHub could be found in [here](https://github.com/reyhanehpahlevan/V-REP_simplus)
 
 
 ## Conclusion ##
