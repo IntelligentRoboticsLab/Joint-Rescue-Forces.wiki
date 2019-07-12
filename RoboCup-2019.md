@@ -47,6 +47,18 @@ The material of the workshop was created during the working week in Cambridge, t
 ### Tursday April 11 - Add Scoring Board in CoSpace Gazebo-ROS version ###
 * Added the scoring boards and item indicators.[Item indicators looked from the ROBOT2 camera](img/ROBOT2_Camera_Image.png) , [Displayed Scores](img/ScoreBoard.jpg)
 
+
+### June & July 2019 - Development of V-REP ###
+* V-REP was considered as another platform that could pass the requirements. The pros and cons were investigated and finally, it was qualified to be the third platform developed by the team.
+* e-puck and pioneer3at robot models were implemented and modified due to the needs defined before. 
+* Robot's camera and sensors were modified to be readable. 
+* First competition Fields were implemented in V-REP in which victims are modeled as the blue and red balls and the ball deposit area had the shape of a gazebo, and moveable and unmoveable boxes were modeled as obstacles.
+* The platform architecture could be found on ----- which shows the structure of Python-based API and ROS-application.
+* A simple code was generated to control the robots in V-REP by using Python-API. 
+* Demo of V-REP example word and challenge.
+* A more complex sample code which shows how the teams can create the world map could be found in ----.
+
+
 ## Conclusion ##
 
 Our approach is summarized with a poster:
