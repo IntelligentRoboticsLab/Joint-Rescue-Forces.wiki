@@ -51,12 +51,12 @@ The material of the workshop was created during the working week in Cambridge, t
 ### June & July 2019 - Development of V-REP ###
 * V-REP was considered as another platform that could pass the requirements. The pros and cons were investigated and finally, it was qualified to be the third platform developed by the team.
 * e-puck and pioneer3at robot models were implemented and modified due to the needs defined before. 
-* Robot's camera and sensors were modified to be readable. 
-* First competition Fields were implemented in V-REP in which victims are modeled as the blue and red balls and the ball deposit area had the shape of a gazebo, and moveable and unmoveable boxes were modeled as obstacles.
-* The platform architecture could be found on ----- which shows the structure of Python-based API and ROS-application.
-* A simple code was generated to control the robots in V-REP by using Python-API. 
+* [Robot's camera and sensors were modified to be readable](http://yon.ir/Ng6n9). 
+* [First competition Fields were implemented in V-REP in which victims are modeled as the blue and red balls and the ball deposit area had the shape of a gazebo, and moveable and unmoveable boxes were modeled as obstacles](http://yon.ir/NPk0f).
+* The platform architecture could be found on [here](http://yon.ir/mk9uD) which shows the structure of Python-based API and ROS-application.
+* [A simple code was generated to control the robots in V-REP by using Python-API](https://github.com/reyhanehpahlevan/V-REP_simplus/tree/master/python_samples/simple). 
 * [Demo of V-REP example word and challenge](http://yon.ir/XvHJB).
-* A more complex sample code which shows how the teams can create the world map could be found in ----.
+* A more complex sample code which shows how the teams can create the world map could be found in [here](https://github.com/reyhanehpahlevan/V-REP_simplus/tree/master/python_samples/complex).
 
 
 ## Conclusion ##
