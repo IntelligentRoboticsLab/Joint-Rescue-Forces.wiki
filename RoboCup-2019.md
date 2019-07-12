@@ -55,7 +55,7 @@ The material of the workshop was created during the working week in Cambridge, t
 * First competition Fields were implemented in V-REP in which victims are modeled as the blue and red balls and the ball deposit area had the shape of a gazebo, and moveable and unmoveable boxes were modeled as obstacles.
 * The platform architecture could be found on ----- which shows the structure of Python-based API and ROS-application.
 * A simple code was generated to control the robots in V-REP by using Python-API. 
-* [Demo of V-REP example word and challenge](yon.ir/XvHJB).
+* [Demo of V-REP example word and challenge](http://yon.ir/XvHJB).
 * A more complex sample code which shows how the teams can create the world map could be found in ----.
 
 
