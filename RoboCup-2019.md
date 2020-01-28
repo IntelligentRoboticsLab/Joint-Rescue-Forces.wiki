@@ -59,6 +59,12 @@ The material of the workshop was created during the working week in Cambridge, t
 * A more complex sample code which shows how the teams can create the world map could be found in [here](https://github.com/reyhanehpahlevan/V-REP_simplus/tree/master/python_samples/complex).
 * V-REP-simplus GitHub could be found in [here](https://github.com/reyhanehpahlevan/V-REP_simplus)
 
+### December 2019 - The release of the alpha version of V-REP platform ###
+The [SimPlus_VRep](https://robocup-simplus.github.io/simplus_vrep/) repository is dedicated to the new Rescue simulation environment for Robocupers from Juniors to Majors and is aimed to be a bridge from Robocup Junior Rescue to Robocup Major Rescue competitions so that a kid could start with it (e.g. by using Scratch to move a simulated robot) and gradually be introduced with more complex problems and languages (e.g. implementing object detection and SLAM in ROS).
+
+In order to have a better understanding of how the installation and running are performed, we have provided a demo. Please have a look at the following video: [https://youtu.be/zule-A18Qzo](https://youtu.be/zule-A18Qzo)
+
+It shows the installation process and runs a sample of robot controlling code in order to show the robot interaction with the environment.
 
 ## Conclusion ##
 
