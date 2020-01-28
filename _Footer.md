@@ -1,1 +1,1 @@
-Created in Cambridge in March 2019 by Josie Hughes, Masaru Shimizu and Arnoud Visser, with Amirreza & Reyhaneh in Tehran. Continued in Sydney in July.
+Created in Cambridge in March 2019 by Josie Hughes, Masaru Shimizu, Arnoud Visser, Amirreza Kabiri and Fatemeh Pahlevan Aghababa. Continued in Sydney, Tehran, and Cambridge from July to December 2019.
